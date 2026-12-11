@@ -121,9 +121,6 @@ update
     
     vars.OldScene = vars.CurrentScene;
     vars.CurrentScene = vars.GetScene();
-
-    print("CurrentScene: " + vars.CurrentScene);
-    print("GoScene: " + current.GoScene);
 }
 
 start
